@@ -6,7 +6,8 @@
 
 with
     hosts as (
-        select
+        -- obt has one row per booking; a dimension needs one row per key
+        select distinct
             host_id,
             host_name,
             host_since,

@@ -6,7 +6,8 @@
 
 with
     listings as (
-        select
+        -- obt has one row per booking; a dimension needs one row per key
+        select distinct
             listing_id,
             property_type,
             room_type,

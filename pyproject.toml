@@ -1,7 +1,7 @@
 [project]
 name = "snowflake"
 version = "0.1.0"
-description = "Add your description here"
+description = "ELT pipeline from S3 to Snowflake, modelled with dbt"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
